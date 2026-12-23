@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FinitePreservation.preservation_fails_in_finite",
+    "FinitePreservation.not_finite_version_of_theorem_3_15",
+    "FinitePreservation.pSentence_preserved",
+    "FinitePreservation.exists_preservedInFinite_not_preserved"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
